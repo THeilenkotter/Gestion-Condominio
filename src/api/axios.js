@@ -5,7 +5,7 @@ const instance = axios.create({
   withCredentials: true 
 });
 
-/* Este interceptor es fundamental: agrega el token de autenticaci\u00f3n en cada petici\u00f3n HTTP */
+/* Este interceptor es fundamental: agrega el token de autenticación en cada petición HTTP */
 instance.interceptors.request.use((config) => {
   const token = localStorage.getItem('token');
   if (token) {
